@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="WATS - Solutions technologiques pour la sécurité et la productivité au Sénégal" />
+    <title>WATS - Solutions Technologiques</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">
+        <img src="logo-wats.jpg" alt="Logo WATS" />
+    </div>
+    <nav id="nav-menu">
+        <a href="#home">Accueil</a>
+        <a href="#products">Produits</a>
+        <a href="#videos">Vidéos</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- Bouton WhatsApp flottant -->
+<a href="https://wa.me/221769285415" class="whatsapp-float" target="_blank" title="Contactez-nous sur WhatsApp">
+    <img src="whatsapp-icon.png" alt="WhatsApp" />
+</a>
+
+<!-- Accueil avec diaporama -->
+<section id="home" class="hero fade-in">
+    <div class="slideshow-container">
+        <div class="slide fade">
+            <img src="surveillance.jpg" alt="Caméras de surveillance" />
+        </div>
+        <div class="slide fade">
+            <img src="produit2.jpg" alt="Produit technologique 2" />
+        </div>
+        <div class="slide fade">
+            <img src="produit3.jpg" alt="Produit technologique 3" />
+        </div>
+        <div class="slide fade">
+            <img src="produit4.jpg" alt="Produit technologique 4" />
+        </div>
+        <div class="slide fade">
+            <img src="produit5.jpg" alt="Produit technologique 5" />
+        </div>
+        <div class="slide fade">
+            <img src="produit6.jpg" alt="Produit technologique 6" />
+        </div>
+    </div>
+    <h1>Bienvenue chez <span class="mark">WATS</span></h1>
+    <p>Des solutions technologiques fiables pour votre sécurité et votre productivité</p>
+    <button onclick="window.location.href='#contact'">Contactez-nous</button>
+</section>
+
+<!-- Produits -->
+<section id="products" class="fade-in">
+    <h2>Nos Produits</h2>
+
+    <div class="gallery">
+
+        <!-- Caméras -->
+        <div class="product-card">
+            <img src="surveillance.jpg" alt="Caméras de surveillance" />
+            <div class="product-info">
+                <h3>Caméra HD 1080p</h3>
+                <p>Surveillance 24h/24 avec vision nocturne.</p>
+                <p class="price">70 000 FCFA</p>
+                <a class="btn-order"
+                   href="https://wa.me/221769285415?text=Bonjour%2C%20je%20souhaite%20commander%20la%20Cam%C3%A9ra%20HD%201080p%20(45%C2%A0000%20FCFA)."
+                   target="_blank" rel="noopener">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Contrôle d'accès -->
+        <div class="product-card">
+            <img src="produit2.jpg" alt="Système de contrôle d’accès" />
+            <div class="product-info">
+                <h3>Contrôle d’accès RFID</h3>
+                <p>Badges, logs et ouverture sécurisée.</p>
+                <p class="price">85 000 FCFA</p>
+                <a class="btn-order"
+                   href="https://wa.me/221769285415?text=Bonjour%2C%20je%20souhaite%20commander%20le%20Contr%C3%B4le%20d%E2%80%99acc%C3%A8s%20RFID%20(85%C2%A0000%20FCFA)."
+                   target="_blank" rel="noopener">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Caisse -->
+        <div class="product-card">
+            <img src="produit3.jpg .jpg" alt="Caisse enregistreuse" />
+            <div class="product-info">
+                <h3>Caisse enregistreuse</h3>
+                <p>Gestion des ventes et inventaires.</p>
+                <p class="price">90 000 FCFA</p>
+                <a class="btn-order"
+                   href="https://wa.me/221769285415?text=Bonjour%2C%20je%20souhaite%20commander%20la%20Caisse%20enregistreuse%20(150%C2%A0000%20FCFA)."
+                   target="_blank" rel="noopener">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Accessoires -->
+        <div class="product-card">
+            <img src="produit4.jpg" alt="Accessoires technologiques" />
+            <div class="product-info">
+                <h3>DELL LATITUDE 7400</h3>
+                <p>Core i5 RAM 8Go Disque SSD 150Go</p>
+                <p class="price">149 500 FCFA</p>
+                <a class="btn-order"
+                   href="https://wa.me/221769285415?text=Bonjour%2C%20je%20souhaite%20commander%20des%20Accessoires%20Tech%20(10%C2%A0000%20FCFA)."
+                   target="_blank" rel="noopener">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Informatique -->
+        <div class="product-card">
+            <img src="produit5.jpg" alt="Matériel informatique" />
+            <div class="product-info">
+                <h3>DELL LATITUDE 7400</h3>
+                <p>Core i5 RAM 8Go Disque SSD 150Go</p>
+                <p class="price">149 500 FCFA</p>
+                <a class="btn-order"
+                   href="https://wa.me/221769285415?text=Bonjour%2C%20je%20souhaite%20commander%20du%20Mat%C3%A9riel%20informatique%20(120%C2%A0000%20FCFA)."
+                   target="_blank" rel="noopener">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- IoT -->
+        <div class="product-card">
+            <img src="produit6.jpg" alt="Solutions connectées" />
+            <div class="product-info">
+                <h3>PC & P%C3%A9riph%C3%A9riques</h3>
+                <p>Ordinateurs, imprimantes et plus</p>
+                <p class="price">90 000 FCFA</p>
+                <a class="btn-order"
+                   href="https://wa.me/221769285415?text=Bonjour%2C%20je%20souhaite%20commander%20une%20Solution%20IoT%20(60%C2%A0000%20FCFA)."
+                   target="_blank" rel="noopener">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Vidéos -->
+<section id="videos" class="fade-in">
+    <h2>Nos Vidéos</h2>
+    <div class="video-container">
+        <video controls>
+            <source src="video1.mp4 .mp4" type="video/mp4" />
+        </video>
+        <video controls>
+            <source src="video2.mp4 .mp4" type="video/mp4" />
+        </video>
+    </div>
+</section>
+
+<!-- À propos -->
+<section id="about" class="fade-in">
+    <h2>À propos de WATS</h2>
+    <p>
+        WATS est une entreprise spécialisée dans la vente, l’installation et la maintenance 
+        de solutions technologiques innovantes. Nous proposons des produits fiables et 
+        performants pour améliorer la sécurité et la productivité de nos clients au Sénégal 
+        et en Afrique de l’Ouest.
+    </p>
+</section>
+
+<!-- Contact décoré -->
+<section id="contact" class="contact-section fade-in">
+    <h2>Contactez-nous</h2>
+
+    <div class="contact-grid">
+        <div class="contact-card">
+            <div class="icon">📞</div>
+            <h3>Téléphone</h3>
+            <p><a href="tel:+221769285415">+221 76 928 54 15</a></p>
+        </div>
+        <div class="contact-card">
+            <div class="icon">💬</div>
+            <h3>WhatsApp</h3>
+            <p><a class="btn-line" href="https://wa.me/221769285415" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+        </div>
+        <div class="contact-card">
+            <div class="icon">✉️</div>
+            <h3>Email</h3>
+            <p><a href="mailto:contact@wats.sn">contact@wats.sn</a></p>
+        </div>
+        <div class="contact-card">
+            <div class="icon">📍</div>
+            <h3>Adresse</h3>
+            <p>Dakar, Sénégal</p>
+        </div>
+    </div>
+
+    <!-- Formulaire => ouvre WhatsApp avec message pré-rempli -->
+    <form id="order-form" class="wa-form">
+        <h3>Demander un devis rapide</h3>
+        <div class="form-row">
+            <input type="text" id="name" placeholder="Votre nom" required />
+            <input type="text" id="product" placeholder="Produit ou service" required />
+        </div>
+        <textarea id="message" rows="4" placeholder="Votre message (quantité, détails, lieu, etc.)"></textarea>
+        <button type="submit" class="btn-primary">Envoyer sur WhatsApp</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 WATS - Tous Soluctions</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
